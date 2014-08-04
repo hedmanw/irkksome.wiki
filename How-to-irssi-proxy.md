@@ -26,3 +26,8 @@ To connect through SSH, enter the following:
 * SSH hostname: **Hostname for your screen server**
 * SSH username: **Your username on the screen host**
 * SSH password: **Your password for the user on the screen host**
+
+Press connect!
+
+Oh wow. We're already done, look at that! Amazing!
+A word of advice: the irssi proxy is a direct mirror of your irssi session running in the screen. Thus, if you drop the server in the app, the irssi session drops from the server. To detach from irssi proxy, you have to kill the app.
