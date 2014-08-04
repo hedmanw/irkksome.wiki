@@ -11,11 +11,18 @@ In irssi, type
 You will be prompted that you have not set a password or port yet. Set a password by typing  
 `/SET irssiproxy_password super-secret-password`  
 Set ports for the IRC networks you wish to access from the proxy.  
-`/SET irssiproxy_ports itstud=2777`  
+`/SET irssiproxy_ports itstud=[port]`  
 Or, if you've got many networks:  
-`/SET irssiproxy_ports itstud=2777 freenode=2778`  
+`/SET irssiproxy_ports itstud=[port1] freenode=[port2]`  
+Where [port] is a number somewhere in between 49152 and 65535.
 
-### 2. Connect to the proxy in irkksome
+### 2. Load irkksome script
+Begin by copying the [irkksome.pl](https://raw.githubusercontent.com/ircSEX/irkksome/develop/irssi/irkksome.pl) script to:  
+`~/.irssi/scripts/`  
+In irssi type  
+`/script load irkksome.pl`  
+
+### 3. Connect to the proxy in irkksome
 In irkksome, start a new connection to Irssi proxy. Now you must decide whether you want to connect through SSH or not. For each network you wish to connect to:
 
 To connect through SSH, enter the following:
