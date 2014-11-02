@@ -16,8 +16,8 @@ Or, if you've got many networks:
 `/SET irssiproxy_ports itstud=[port1] freenode=[port2]`  
 Where [port] is a number somewhere in between 49152 and 65535.
 
-### 2. Load irkksome script
-Begin by copying the [irkksome.pl](https://raw.githubusercontent.com/ircSEX/irkksome/develop/irssi/irkksome.pl) script to:  
+### 2. Load awesome irkksome backlog script
+Copy the [irkksome.pl](https://raw.githubusercontent.com/ircSEX/irkksome/develop/irssi/irkksome.pl) script to:  
 `~/.irssi/scripts/`  
 In irssi type  
 `/script load irkksome.pl`  
@@ -37,4 +37,6 @@ To connect through SSH, enter the following:
 Press connect!
 
 Oh wow. We're already done, look at that! Amazing!
-A word of advice: the irssi proxy is a direct mirror of your irssi session running in the screen. Thus, if you drop the server in the app, the irssi session drops from the server. To detach from irssi proxy, you have to kill the app.
+
+Extra:
+The irssi proxy connection is a direct mirror of your irssi session running in the screen. They can be run simultaneously.
