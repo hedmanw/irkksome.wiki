@@ -33,6 +33,7 @@ To connect through SSH, enter the following:
 * SSH hostname: **Hostname for your screen server**
 * SSH username: **Your username on the screen host**
 * SSH password: **Your password for the user on the screen host**
+* Use pubkey auth: Check if you want to use SSH public key authentication for the connection.
 
 Press connect!
 
