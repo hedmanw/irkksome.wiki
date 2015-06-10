@@ -19,10 +19,8 @@ Without further ado:
 
 **Just stuff:**
 (= things that require a bit more contemplation)
-* SSH-key autoupload
-* URL-detection in messages
-* Fragment manager for navigation
-* New hilight manager with settings
+* Better fragment managing for navigation
+* Message persistence
 
 **Big stuff:**
 (= architecture stuff, some large scale refactoring and APIs)
